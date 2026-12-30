@@ -37,10 +37,32 @@ This project was developed as a practical learning project to improve my skills 
 6. Create the `students` table with the required columns.
 7. Configure your database connection in `database.php`.
 8. Open the following URL in your browser:
+9. Copy `database.example.php` and rename the copy to `database.php`.
+10. Update the database credentials in `database.php` according to your local MySQL configuration.
+11. Open the following URL in your browser:
 
-   `http://localhost/student-management-system/`
+`http://localhost/student-management-system/`
+
 
 ## Database Structure
+### Create the Students Table
+
+Run the following SQL in phpMyAdmin:
+
+```sql
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    student_id VARCHAR(20) NOT NULL UNIQUE,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    phone VARCHAR(20) NULL,
+    gender VARCHAR(20) NULL,
+    date_of_birth DATE NULL,
+    course VARCHAR(100) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
 
 The application uses a MySQL database named `studentmanagementdb`.
 
@@ -56,6 +78,8 @@ The `students` table contains the following fields:
 - `date_of_birth`
 - `course`
 - `created_at`
+
+
 
 ## Future Improvements
 
