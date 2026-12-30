@@ -78,6 +78,16 @@ The `students` table contains the following fields:
 - `date_of_birth`
 - `course`
 - `created_at`
+## Screenshots
+
+### Student List
+![Student List](screenshots/student-list.png)
+
+### Register Student
+![Register Student](screenshots/register-student.png)
+
+### Edit Student
+![Edit Student](screenshots/edit.png)
 
 
 
